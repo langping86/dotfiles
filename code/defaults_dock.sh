@@ -13,7 +13,7 @@ defaults write com.apple.dock ResetLaunchPad -int 1
 defaults write com.apple.dock autohide -int 1
 
 # Dock 位置
-defaults write com.apple.dock orientation -string left
+defaults write com.apple.dock orientation -string bottom
 
 # Dock 大小
 defaults write com.apple.dock mod-count -int 20
@@ -63,6 +63,3 @@ for dockItem in {/System/Applications/Launchpad,'/Applications/Sublime Text'}.ap
 done
 
 killall Dock
-
-
-
