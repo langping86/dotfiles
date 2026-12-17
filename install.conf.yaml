@@ -2,11 +2,20 @@
     link:
         relink: true # Automatically remove old symlinks they exist
         create: true # Automatically create parent directories as needed
+        force: true # Overwrite existing files with symlinks
 - clean: ['~'] # Check the home directory for dead links
 - link:
     ~/.zshrc: zshrc
-    ~/.vimrc: vimrc
+    ~/.zprofile: zprofile
+    ~/.zshenv: zshenv
+    ~/.bash_profile: bash_profile
+    ~/.profile: profile
+    ~/.tcshrc: tcshrc
     ~/.gitconfig: gitconfig
+    ~/.tmux.conf: tmux.conf
+    ~/.config/btop/btop.conf: config/btop/btop.conf
+    ~/.config/htop/htoprc: config/htop/htoprc
+    ~/.config/ghostty/config: config/ghostty/config
+    ~/.config/git/ignore: config/git/ignore
 - shell:
     - [git submodule update --init --recursive, Installing submodules] # Example shell command
-
